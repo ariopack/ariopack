@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ARIOPACK - Professional Packaging Solutions">
+  <title>ARIOPACK | آریوپک</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      background: #f5f7fa;
+      color: #172b3a;
+      line-height: 1.9;
+    }
+
+    header {
+      background: #102b46;
+      color: white;
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 30px;
+      font-weight: bold;
+      color: #f5b942;
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #f5b942;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #102b46, #087e8b);
+      color: white;
+      text-align: center;
+      padding: 110px 20px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 19px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #f5b942;
+      color: #102b46;
+      padding: 12px 30px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 15px;
+    }
+
+    section {
+      padding: 65px 8%;
+      text-align: center;
+    }
+
+    section h2 {
+      font-size: 29px;
+      margin-bottom: 25px;
+      color: #102b46;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+    }
+
+    .service {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+    }
+
+    .service h3 {
+      color: #087e8b;
+      margin-bottom: 12px;
+    }
+
+    #contact {
+      background: #e9f0f5;
+    }
+
+    footer {
+      background: #102b46;
+      color: white;
+      text-align: center;
+      padding: 28px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        justify-content: center;
+        gap: 15px;
+      }
+
+      .hero h1 {
+        font-size: 29px;
+      }
+
+      nav a {
+        margin: 5px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">ARIOPACK</div>
+
+    <nav>
+      <a href="#home">خانه</a>
+      <a href="#about">درباره ما</a>
+      <a href="#services">خدمات</a>
+      <a href="#contact">تماس</a>
+    </nav>
+  </header>
+
+  <div class="hero" id="home">
+    <h1>به دنیای ARIOPACK خوش آمدید</h1>
+    <p>راهکارهای نوین و حرفه‌ای در دنیای بسته‌بندی</p>
+    <a class="btn" href="#contact">ارتباط با ما</a>
+  </div>
+
+  <section id="about">
+    <h2>درباره آریوپک</h2>
+    <p>
+      آریوپک با هدف ارائه راهکارهای حرفه‌ای،
+      خلاقانه و نوین در حوزه بسته‌بندی فعالیت می‌کند.
+    </p>
+  </section>
+
+  <section id="services">
+    <h2>خدمات ما</h2>
+
+    <div class="services">
+
+      <div class="service">
+        <h3>بسته‌بندی</h3>
+        <p>راهکارهای بسته‌بندی متناسب با نیاز کسب‌وکارها.</p>
+      </div>
+
+      <div class="service">
+        <h3>طراحی</h3>
+        <p>ایده‌های خلاقانه برای معرفی بهتر محصولات.</p>
+      </div>
+
+      <div class="service">
+        <h3>مشاوره</h3>
+        <p>همراهی در انتخاب بهترین راهکار بسته‌بندی.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>ارتباط با آریوپک</h2>
+    <p>برای همکاری و دریافت اطلاعات بیشتر با ما در ارتباط باشید.</p>
+    <a class="btn" href="mailto:info@ariopack.com">
+      ارسال ایمیل
+    </a>
+  </section>
+
+  <footer>
+    <p>© 2026 ARIOPACK - All Rights Reserved</p>
+    <p>Official Website of ARIOPACK</p>
+  </footer>
+
+</body>
+</html>
