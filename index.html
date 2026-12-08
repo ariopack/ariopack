@@ -1,117 +1,134 @@
 
 <!DOCTYPE html>
-<html lang="fa" dir="rtl">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="ARIOPACK - Global Packaging Trading and Supply">
-<title>ARIOPACK | Global Packaging Trading</title>
+<meta name="description" content="ARIOPACK - Global Trading, Import, Export and Sourcing.">
+<title>ARIOPACK | Global Trading</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,Tahoma,sans-serif;background:#f5f8fa;color:#172b3a;line-height:1.9}
-header{background:#102b46;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
-.logo{font-size:29px;font-weight:bold;color:#38c5bd;letter-spacing:2px}
-nav a{color:white;text-decoration:none;margin:0 10px;font-size:14px}
-nav a:hover{color:#38c5bd}
-.lang{border:1px solid #38c5bd;background:transparent;color:white;padding:8px 15px;border-radius:6px;cursor:pointer}
-.hero{background:linear-gradient(130deg,#102b46,#087e8b);color:white;text-align:center;padding:100px 20px}
-.hero h1{font-size:40px;margin-bottom:15px}
-.hero p{font-size:19px;max-width:700px;margin:auto}
-.btn{display:inline-block;background:#38c5bd;color:#102b46;padding:12px 28px;border-radius:6px;text-decoration:none;font-weight:bold;margin-top:25px}
-section{padding:65px 8%;text-align:center}
-section h2{font-size:29px;color:#102b46;margin-bottom:20px}
-.intro{max-width:800px;margin:auto}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:30px}
-.card{background:white;padding:30px 22px;border-radius:12px;box-shadow:0 4px 18px #0000000c}
-.card h3{color:#087e8b;margin-bottom:12px}
-#contact{background:#e8f1f5}
-footer{background:#102b46;color:white;text-align:center;padding:28px}
-footer span{color:#38c5bd}
-[dir="ltr"] nav a{margin:0 10px}
+body{font-family:Arial,sans-serif;background:#f5f8fc;color:#172b4d;line-height:1.7}
+header{background:#071b38;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{display:flex;align-items:center;gap:10px;font-size:25px;font-weight:bold;letter-spacing:2px}
+.logo svg{width:43px;height:43px}
+nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+button{cursor:pointer;border:0;border-radius:7px;padding:10px 17px;font-weight:bold}
+.lang{background:#1689e9;color:white}
+.hero{background:linear-gradient(120deg,#071b38,#124b82);color:white;padding:100px 8%;text-align:center}
+.hero h1{font-size:clamp(35px,6vw,58px);line-height:1.2;margin-bottom:20px}
+.hero p{font-size:19px;color:#d6e8fa;max-width:700px;margin:0 auto 30px}
+.cta{background:#1689e9;color:white;padding:14px 28px;text-decoration:none;border-radius:7px;display:inline-block}
+section{padding:75px 8%}
+.heading{text-align:center;margin-bottom:40px}
+.heading h2{font-size:32px;color:#0b2a50;margin-bottom:10px}
+.heading p{color:#65758a}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.card{background:white;padding:28px;border-radius:12px;box-shadow:0 5px 25px #102e5010;border:1px solid #e5edf6}
+.card .symbol{font-size:35px;margin-bottom:15px}
+.card h3{margin-bottom:10px;color:#1266aa}
+.about{background:white}
+.about-content{max-width:850px;margin:auto;text-align:center}
+.about-content p{color:#586b80;font-size:17px}
+.contact{text-align:center;background:#eaf2fa}
+footer{background:#071b38;color:#c7d8eb;text-align:center;padding:25px}
+footer strong{color:white}
 @media(max-width:600px){
- header{justify-content:center;gap:12px}
- .hero h1{font-size:29px}
- nav{width:100%;text-align:center}
- nav a{margin:5px}
+header{justify-content:center}
+nav{justify-content:center;gap:12px}
+.hero{padding:75px 6%}
+section{padding:55px 6%}
 }
 </style>
 </head>
 <body>
 
 <header>
-<div class="logo">ARIOPACK</div>
+<div class="logo">
+<svg viewBox="0 0 100 100" fill="none" aria-label="ARIOPACK logo">
+<path d="M12 78L48 12L84 78H65L48 47L31 78Z" fill="#1689e9"/>
+<circle cx="58" cy="48" r="29" stroke="#fff" stroke-width="5"/>
+<path d="M29 48H87M58 19C42 34 42 62 58 77M58 19C74 34 74 62 58 77" stroke="#fff" stroke-width="2.5"/>
+<path d="M72 12L90 16L84 33" stroke="#48b4ff" stroke-width="5" stroke-linecap="round"/>
+</svg>
+ARIOPACK
+</div>
 <nav>
-<a href="#home" data-fa="خانه" data-en="Home">خانه</a>
-<a href="#about" data-fa="درباره ما" data-en="About">درباره ما</a>
-<a href="#services" data-fa="خدمات" data-en="Services">خدمات</a>
-<a href="#contact" data-fa="تماس" data-en="Contact">تماس</a>
+<a href="#home" data-en="Home" data-fa="خانه">Home</a>
+<a href="#about" data-en="About Us" data-fa="درباره ما">About Us</a>
+<a href="#services" data-en="Services" data-fa="خدمات">Services</a>
+<a href="#contact" data-en="Contact" data-fa="تماس با ما">Contact</a>
+<button class="lang" onclick="toggleLanguage()">فارسی / EN</button>
 </nav>
-<button class="lang" onclick="toggleLanguage()">EN / فارسی</button>
 </header>
 
 <main>
 <div class="hero" id="home">
-<h1 data-fa="به دنیای ARIOPACK خوش آمدید" data-en="Welcome to ARIOPACK">به دنیای ARIOPACK خوش آمدید</h1>
-<p data-fa="همراه تجاری شما در تأمین و تجارت محصولات بسته‌بندی در بازارهای جهانی"
-data-en="Your business partner in packaging product sourcing and trading across global markets">
-همراه تجاری شما در تأمین و تجارت محصولات بسته‌بندی در بازارهای جهانی
-</p>
-<a class="btn" href="#contact" data-fa="شروع همکاری" data-en="Start Cooperation">شروع همکاری</a>
+<h1 data-en="Connecting Markets,<br>Creating Opportunities." data-fa="اتصال بازارها،<br> خلق فرصت‌ها.">Connecting Markets,<br>Creating Opportunities.</h1>
+<p data-en="Your partner in global trading, import, export and international sourcing." data-fa="همراه شما در تجارت جهانی، واردات، صادرات و تأمین بین‌المللی کالا.">Your partner in global trading, import, export and international sourcing.</p>
+<a class="cta" href="#contact" data-en="Contact Our Team" data-fa="ارتباط با ما">Contact Our Team</a>
 </div>
 
-<section id="about">
-<h2 data-fa="درباره آریوپک" data-en="About ARIOPACK">درباره آریوپک</h2>
-<p class="intro"
-data-fa="ARIOPACK یک برند تجاری با تمرکز بر تأمین، معرفی و تجارت محصولات و راهکارهای بسته‌بندی است. هدف ما ایجاد ارتباط مؤثر میان تأمین‌کنندگان و مشتریان در بازارهای مختلف جهان است."
-data-en="ARIOPACK is a trading brand focused on sourcing and supplying packaging products and solutions. Our goal is to build effective connections between suppliers and customers across international markets.">
-ARIOPACK یک برند تجاری با تمرکز بر تأمین، معرفی و تجارت محصولات و راهکارهای بسته‌بندی است. هدف ما ایجاد ارتباط مؤثر میان تأمین‌کنندگان و مشتریان در بازارهای مختلف جهان است.
+<section id="about" class="about">
+<div class="heading">
+<h2 data-en="About ARIOPACK" data-fa="درباره آریوپک">About ARIOPACK</h2>
+</div>
+<div class="about-content">
+<p data-en="ARIOPACK is a global trading brand focused on connecting markets and creating opportunities through international trade, sourcing, import and export services. Our vision is to build reliable business connections worldwide."
+data-fa="آریوپک یک برند بازرگانی بین‌المللی با تمرکز بر ایجاد ارتباط میان بازارها و فرصت‌های تجاری از طریق خدمات تأمین کالا، واردات و صادرات است. چشم‌انداز ما توسعه ارتباطات تجاری قابل اعتماد در سراسر جهان است.">
+ARIOPACK is a global trading brand focused on connecting markets and creating opportunities through international trade, sourcing, import and export services.
 </p>
+</div>
 </section>
 
 <section id="services">
-<h2 data-fa="حوزه فعالیت ما" data-en="What We Do">حوزه فعالیت ما</h2>
-<div class="grid">
+<div class="heading">
+<h2 data-en="Our Services" data-fa="خدمات ما">Our Services</h2>
+<p data-en="Global trade solutions" data-fa="راهکارهای تجارت جهانی">Global trade solutions</p>
+</div>
+<div class="cards">
 <div class="card">
-<h3 data-fa="تأمین محصولات" data-en="Product Sourcing">تأمین محصولات</h3>
-<p data-fa="شناسایی و بررسی گزینه‌های تأمین محصولات بسته‌بندی متناسب با نیاز مشتریان."
-data-en="Identifying and evaluating packaging product sourcing options based on customer needs.">شناسایی و بررسی گزینه‌های تأمین محصولات بسته‌بندی متناسب با نیاز مشتریان.</p>
+<div class="symbol">🌍</div>
+<h3 data-en="Global Trading" data-fa="بازرگانی جهانی">Global Trading</h3>
+<p data-en="Connecting businesses and markets across borders." data-fa="ایجاد ارتباط تجاری میان کسب‌وکارها و بازارهای بین‌المللی.">Connecting businesses and markets across borders.</p>
 </div>
 <div class="card">
-<h3 data-fa="تجارت بین‌المللی" data-en="International Trading">تجارت بین‌المللی</h3>
-<p data-fa="تمرکز بر ایجاد ارتباطات تجاری و فرصت‌های همکاری در بازارهای جهانی."
-data-en="Building business connections and cooperation opportunities in global markets.">تمرکز بر ایجاد ارتباطات تجاری و فرصت‌های همکاری در بازارهای جهانی.</p>
+<div class="symbol">🚢</div>
+<h3 data-en="Import & Export" data-fa="واردات و صادرات">Import & Export</h3>
+<p data-en="Supporting international buying and selling opportunities." data-fa="پشتیبانی از فرصت‌های خرید و فروش بین‌المللی.">Supporting international buying and selling opportunities.</p>
 </div>
 <div class="card">
-<h3 data-fa="همکاری تجاری" data-en="Business Cooperation">همکاری تجاری</h3>
-<p data-fa="ارتباط با شرکت‌ها، تأمین‌کنندگان و خریداران محصولات بسته‌بندی."
-data-en="Connecting with packaging suppliers, companies and buyers.">ارتباط با شرکت‌ها، تأمین‌کنندگان و خریداران محصولات بسته‌بندی.</p>
+<div class="symbol">🤝</div>
+<h3 data-en="Global Sourcing" data-fa="تأمین بین‌المللی کالا">Global Sourcing</h3>
+<p data-en="Finding suppliers and commercial opportunities worldwide." data-fa="شناسایی تأمین‌کنندگان و فرصت‌های تجاری در سراسر جهان.">Finding suppliers and commercial opportunities worldwide.</p>
 </div>
 </div>
 </section>
 
-<section id="contact">
-<h2 data-fa="ارتباط با آریوپک" data-en="Contact ARIOPACK">ارتباط با آریوپک</h2>
-<p data-fa="برای پیشنهاد همکاری و ارتباط تجاری با ما در تماس باشید."
-data-en="Contact us for business inquiries and cooperation opportunities.">
-برای پیشنهاد همکاری و ارتباط تجاری با ما در تماس باشید.
-</p>
-<p style="margin-top:15px;color:#087e8b">ARIOPACK | Global Business Connections</p>
+<section id="contact" class="contact">
+<div class="heading">
+<h2 data-en="Let's Connect" data-fa="با ما در ارتباط باشید">Let's Connect</h2>
+<p data-en="Have a business inquiry? We would like to hear from you." data-fa="پیشنهاد یا درخواست همکاری تجاری دارید؟ با ما در ارتباط باشید.">Have a business inquiry? We would like to hear from you.</p>
+</div>
+<a class="cta" href="mailto:info@ariopack.com">info@ariopack.com</a>
 </section>
 </main>
 
 <footer>
-<p>© 2026 <span>ARIOPACK</span> | All Rights Reserved</p>
-<p data-fa="تجارت و تأمین محصولات بسته‌بندی" data-en="Packaging Trading & Supply">تجارت و تأمین محصولات بسته‌بندی</p>
+<strong>ARIOPACK</strong>
+<p>Connecting Markets, Creating Opportunities.</p>
+<p>© 2026 ARIOPACK. All Rights Reserved.</p>
 </footer>
 
 <script>
-let currentLanguage="fa";
+let currentLang="en";
 function toggleLanguage(){
-currentLanguage=currentLanguage==="fa"?"en":"fa";
-document.documentElement.lang=currentLanguage;
-document.documentElement.dir=currentLanguage==="fa"?"rtl":"ltr";
-document.querySelectorAll("[data-fa]").forEach(element=>{
-element.textContent=element.getAttribute("data-"+currentLanguage);
+currentLang=currentLang==="en"?"fa":"en";
+document.documentElement.lang=currentLang;
+document.documentElement.dir=currentLang==="fa"?"rtl":"ltr";
+document.querySelectorAll("[data-en]").forEach(el=>{
+el.innerHTML=el.getAttribute("data-"+currentLang);
 });
 }
 </script>
