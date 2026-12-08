@@ -2,204 +2,118 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="ARIOPACK - Professional Packaging Solutions">
-  <title>ARIOPACK | آریوپک</title>
-
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: Tahoma, Arial, sans-serif;
-      background: #f5f7fa;
-      color: #172b3a;
-      line-height: 1.9;
-    }
-
-    header {
-      background: #102b46;
-      color: white;
-      padding: 20px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-    }
-
-    .logo {
-      font-size: 30px;
-      font-weight: bold;
-      color: #f5b942;
-      letter-spacing: 2px;
-    }
-
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin: 0 10px;
-      font-size: 14px;
-    }
-
-    nav a:hover {
-      color: #f5b942;
-    }
-
-    .hero {
-      background: linear-gradient(135deg, #102b46, #087e8b);
-      color: white;
-      text-align: center;
-      padding: 110px 20px;
-    }
-
-    .hero h1 {
-      font-size: 42px;
-      margin-bottom: 15px;
-    }
-
-    .hero p {
-      font-size: 19px;
-      margin-bottom: 20px;
-    }
-
-    .btn {
-      display: inline-block;
-      background: #f5b942;
-      color: #102b46;
-      padding: 12px 30px;
-      border-radius: 7px;
-      text-decoration: none;
-      font-weight: bold;
-      margin-top: 15px;
-    }
-
-    section {
-      padding: 65px 8%;
-      text-align: center;
-    }
-
-    section h2 {
-      font-size: 29px;
-      margin-bottom: 25px;
-      color: #102b46;
-    }
-
-    .services {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 22px;
-    }
-
-    .service {
-      background: white;
-      padding: 30px;
-      border-radius: 12px;
-      box-shadow: 0 4px 18px rgba(0,0,0,0.06);
-    }
-
-    .service h3 {
-      color: #087e8b;
-      margin-bottom: 12px;
-    }
-
-    #contact {
-      background: #e9f0f5;
-    }
-
-    footer {
-      background: #102b46;
-      color: white;
-      text-align: center;
-      padding: 28px;
-    }
-
-    @media (max-width: 600px) {
-      header {
-        justify-content: center;
-        gap: 15px;
-      }
-
-      .hero h1 {
-        font-size: 29px;
-      }
-
-      nav a {
-        margin: 5px;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ARIOPACK - Global Packaging Trading and Supply">
+<title>ARIOPACK | Global Packaging Trading</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Tahoma,sans-serif;background:#f5f8fa;color:#172b3a;line-height:1.9}
+header{background:#102b46;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.logo{font-size:29px;font-weight:bold;color:#38c5bd;letter-spacing:2px}
+nav a{color:white;text-decoration:none;margin:0 10px;font-size:14px}
+nav a:hover{color:#38c5bd}
+.lang{border:1px solid #38c5bd;background:transparent;color:white;padding:8px 15px;border-radius:6px;cursor:pointer}
+.hero{background:linear-gradient(130deg,#102b46,#087e8b);color:white;text-align:center;padding:100px 20px}
+.hero h1{font-size:40px;margin-bottom:15px}
+.hero p{font-size:19px;max-width:700px;margin:auto}
+.btn{display:inline-block;background:#38c5bd;color:#102b46;padding:12px 28px;border-radius:6px;text-decoration:none;font-weight:bold;margin-top:25px}
+section{padding:65px 8%;text-align:center}
+section h2{font-size:29px;color:#102b46;margin-bottom:20px}
+.intro{max-width:800px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:30px}
+.card{background:white;padding:30px 22px;border-radius:12px;box-shadow:0 4px 18px #0000000c}
+.card h3{color:#087e8b;margin-bottom:12px}
+#contact{background:#e8f1f5}
+footer{background:#102b46;color:white;text-align:center;padding:28px}
+footer span{color:#38c5bd}
+[dir="ltr"] nav a{margin:0 10px}
+@media(max-width:600px){
+ header{justify-content:center;gap:12px}
+ .hero h1{font-size:29px}
+ nav{width:100%;text-align:center}
+ nav a{margin:5px}
+}
+</style>
 </head>
-
 <body>
 
-  <header>
-    <div class="logo">ARIOPACK</div>
+<header>
+<div class="logo">ARIOPACK</div>
+<nav>
+<a href="#home" data-fa="خانه" data-en="Home">خانه</a>
+<a href="#about" data-fa="درباره ما" data-en="About">درباره ما</a>
+<a href="#services" data-fa="خدمات" data-en="Services">خدمات</a>
+<a href="#contact" data-fa="تماس" data-en="Contact">تماس</a>
+</nav>
+<button class="lang" onclick="toggleLanguage()">EN / فارسی</button>
+</header>
 
-    <nav>
-      <a href="#home">خانه</a>
-      <a href="#about">درباره ما</a>
-      <a href="#services">خدمات</a>
-      <a href="#contact">تماس</a>
-    </nav>
-  </header>
+<main>
+<div class="hero" id="home">
+<h1 data-fa="به دنیای ARIOPACK خوش آمدید" data-en="Welcome to ARIOPACK">به دنیای ARIOPACK خوش آمدید</h1>
+<p data-fa="همراه تجاری شما در تأمین و تجارت محصولات بسته‌بندی در بازارهای جهانی"
+data-en="Your business partner in packaging product sourcing and trading across global markets">
+همراه تجاری شما در تأمین و تجارت محصولات بسته‌بندی در بازارهای جهانی
+</p>
+<a class="btn" href="#contact" data-fa="شروع همکاری" data-en="Start Cooperation">شروع همکاری</a>
+</div>
 
-  <div class="hero" id="home">
-    <h1>به دنیای ARIOPACK خوش آمدید</h1>
-    <p>راهکارهای نوین و حرفه‌ای در دنیای بسته‌بندی</p>
-    <a class="btn" href="#contact">ارتباط با ما</a>
-  </div>
+<section id="about">
+<h2 data-fa="درباره آریوپک" data-en="About ARIOPACK">درباره آریوپک</h2>
+<p class="intro"
+data-fa="ARIOPACK یک برند تجاری با تمرکز بر تأمین، معرفی و تجارت محصولات و راهکارهای بسته‌بندی است. هدف ما ایجاد ارتباط مؤثر میان تأمین‌کنندگان و مشتریان در بازارهای مختلف جهان است."
+data-en="ARIOPACK is a trading brand focused on sourcing and supplying packaging products and solutions. Our goal is to build effective connections between suppliers and customers across international markets.">
+ARIOPACK یک برند تجاری با تمرکز بر تأمین، معرفی و تجارت محصولات و راهکارهای بسته‌بندی است. هدف ما ایجاد ارتباط مؤثر میان تأمین‌کنندگان و مشتریان در بازارهای مختلف جهان است.
+</p>
+</section>
 
-  <section id="about">
-    <h2>درباره آریوپک</h2>
-    <p>
-      آریوپک با هدف ارائه راهکارهای حرفه‌ای،
-      خلاقانه و نوین در حوزه بسته‌بندی فعالیت می‌کند.
-    </p>
-  </section>
+<section id="services">
+<h2 data-fa="حوزه فعالیت ما" data-en="What We Do">حوزه فعالیت ما</h2>
+<div class="grid">
+<div class="card">
+<h3 data-fa="تأمین محصولات" data-en="Product Sourcing">تأمین محصولات</h3>
+<p data-fa="شناسایی و بررسی گزینه‌های تأمین محصولات بسته‌بندی متناسب با نیاز مشتریان."
+data-en="Identifying and evaluating packaging product sourcing options based on customer needs.">شناسایی و بررسی گزینه‌های تأمین محصولات بسته‌بندی متناسب با نیاز مشتریان.</p>
+</div>
+<div class="card">
+<h3 data-fa="تجارت بین‌المللی" data-en="International Trading">تجارت بین‌المللی</h3>
+<p data-fa="تمرکز بر ایجاد ارتباطات تجاری و فرصت‌های همکاری در بازارهای جهانی."
+data-en="Building business connections and cooperation opportunities in global markets.">تمرکز بر ایجاد ارتباطات تجاری و فرصت‌های همکاری در بازارهای جهانی.</p>
+</div>
+<div class="card">
+<h3 data-fa="همکاری تجاری" data-en="Business Cooperation">همکاری تجاری</h3>
+<p data-fa="ارتباط با شرکت‌ها، تأمین‌کنندگان و خریداران محصولات بسته‌بندی."
+data-en="Connecting with packaging suppliers, companies and buyers.">ارتباط با شرکت‌ها، تأمین‌کنندگان و خریداران محصولات بسته‌بندی.</p>
+</div>
+</div>
+</section>
 
-  <section id="services">
-    <h2>خدمات ما</h2>
+<section id="contact">
+<h2 data-fa="ارتباط با آریوپک" data-en="Contact ARIOPACK">ارتباط با آریوپک</h2>
+<p data-fa="برای پیشنهاد همکاری و ارتباط تجاری با ما در تماس باشید."
+data-en="Contact us for business inquiries and cooperation opportunities.">
+برای پیشنهاد همکاری و ارتباط تجاری با ما در تماس باشید.
+</p>
+<p style="margin-top:15px;color:#087e8b">ARIOPACK | Global Business Connections</p>
+</section>
+</main>
 
-    <div class="services">
+<footer>
+<p>© 2026 <span>ARIOPACK</span> | All Rights Reserved</p>
+<p data-fa="تجارت و تأمین محصولات بسته‌بندی" data-en="Packaging Trading & Supply">تجارت و تأمین محصولات بسته‌بندی</p>
+</footer>
 
-      <div class="service">
-        <h3>بسته‌بندی</h3>
-        <p>راهکارهای بسته‌بندی متناسب با نیاز کسب‌وکارها.</p>
-      </div>
-
-      <div class="service">
-        <h3>طراحی</h3>
-        <p>ایده‌های خلاقانه برای معرفی بهتر محصولات.</p>
-      </div>
-
-      <div class="service">
-        <h3>مشاوره</h3>
-        <p>همراهی در انتخاب بهترین راهکار بسته‌بندی.</p>
-      </div>
-
-    </div>
-  </section>
-
-  <section id="contact">
-    <h2>ارتباط با آریوپک</h2>
-    <p>برای همکاری و دریافت اطلاعات بیشتر با ما در ارتباط باشید.</p>
-    <a class="btn" href="mailto:info@ariopack.com">
-      ارسال ایمیل
-    </a>
-  </section>
-
-  <footer>
-    <p>© 2026 ARIOPACK - All Rights Reserved</p>
-    <p>Official Website of ARIOPACK</p>
-  </footer>
-
+<script>
+let currentLanguage="fa";
+function toggleLanguage(){
+currentLanguage=currentLanguage==="fa"?"en":"fa";
+document.documentElement.lang=currentLanguage;
+document.documentElement.dir=currentLanguage==="fa"?"rtl":"ltr";
+document.querySelectorAll("[data-fa]").forEach(element=>{
+element.textContent=element.getAttribute("data-"+currentLanguage);
+});
+}
+</script>
 </body>
 </html>
